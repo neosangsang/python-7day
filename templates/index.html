@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+
+{% block title %}홈 — Python 7day{% endblock %}
+
+{% block content %}
+<section class="hero">
+    <h1>{{ greeting }}</h1>
+    <p class="lead">{{ description }}</p>
+    <a href="{{ url_for('about') }}" class="btn">더 알아보기</a>
+</section>
+
+<section class="features">
+    <h2>주요 기능</h2>
+    <ul class="feature-list">
+        {% for item in features %}
+        <li class="feature-card">
+            <h3>{{ item.title }}</h3>
+            <p>{{ item.body }}</p>
+        </li>
+        {% endfor %}
+    </ul>
+</section>
+{% endblock %}

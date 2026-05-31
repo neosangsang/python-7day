@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+
+{% block title %}소개 — Python 7day{% endblock %}
+
+{% block content %}
+<section class="page">
+    <h1>소개</h1>
+    <p>{{ about_text }}</p>
+    <p><a href="{{ url_for('home') }}">← 홈으로</a></p>
+</section>
+{% endblock %}
